@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.venv/
+venv/
+
+# FastAPI / Uvicorn
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Docker
+.env
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Cache divers
+.cache/
+.parcel-cache/
+.turbo/
+
+.ipynb_checkpoints/
+
+database/db/
+data/export/
+data/intermediate/
+data/ml/
+
+database/db/

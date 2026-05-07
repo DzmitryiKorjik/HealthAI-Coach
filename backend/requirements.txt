@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+alembic
+sqlalchemy
+pandas
+psycopg2-binary
+python-jose
+passlib[bcrypt]
+bcrypt==3.2.2
+pytest
+pytest-cov
+httpx
+python-multipart
